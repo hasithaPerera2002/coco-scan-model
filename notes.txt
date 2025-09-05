@@ -1,0 +1,3 @@
+https://colab.research.google.com/drive/1r-cUhNuw9Ni9GzA8bwh68vutWtgPp5dS#scrollTo=JuEB-prCTZEh
+
+onnx2tf -i model.onnx

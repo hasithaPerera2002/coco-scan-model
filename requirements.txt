@@ -1,0 +1,13 @@
+numpy==1.26.4
+torch
+torchvision
+onnx
+onnx-tf
+tensorflow==2.14.0
+tensorflow-addons==0.22.0
+tensorflow-probability==0.22.0
+onnx2tf
+onnx_graphsurgeon
+sng4onnx
+ai_edge_litert
+psutil
